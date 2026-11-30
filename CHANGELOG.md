@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-11-30 13:18 UTC · [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454)
+
+**Feature flags**
+- changed `guardian_native_action_framing` stage: "UnderDevelopment" → "Removed"
+
+**Commits that touched these files**
+- [#64729](https://github.com/openai/codex/pull/64729) Frame pending native multi-agent calls in Guardian reviews (#64729) (2026-11-30 12:52 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/b9e830fb986a...bda8fc3c042a)
+
 ## 2026-11-27 00:03 UTC · [`openai/codex@b9e830fb986a`](https://github.com/openai/codex/commit/b9e830fb986ae478ce59c3c97408bdfa1bd5ddab)
 
 **Feature flags**

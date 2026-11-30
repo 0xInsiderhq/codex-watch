@@ -7,16 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-11-27 00:03 UTC · [`openai/codex@b9e830fb986a`](https://github.com/openai/codex/commit/b9e830fb986ae478ce59c3c97408bdfa1bd5ddab)
+### 2026-11-30 13:18 UTC · [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454)
 
 **Feature flags**
-- added `guardianv3.shadow_enabled` (UnderDevelopment, off by default)
-- removed `guardianv3_shadow`
+- changed `guardian_native_action_framing` stage: "UnderDevelopment" → "Removed"
 
 **Commits that touched these files**
-- [#64187](https://github.com/openai/codex/pull/64187) Configure Guardian V3 shadow reviews from the root thread (#64187) (2026-11-26 17:16 UTC)
+- [#64729](https://github.com/openai/codex/pull/64729) Frame pending native multi-agent calls in Guardian reviews (#64729) (2026-11-30 12:52 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/d0b140efb5d3...b9e830fb986a)
+[Full diff since the last change](https://github.com/openai/codex/compare/b9e830fb986a...bda8fc3c042a)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -54,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@b9e830fb986a`](https://github.com/openai/codex/commit/b9e830fb986ae478ce59c3c97408bdfa1bd5ddab), committed 2026-11-26T22:54:05Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454), committed 2026-11-30T13:09:06Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
