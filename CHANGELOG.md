@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-01 22:42 UTC · [`openai/codex@997204b7f9e5`](https://github.com/openai/codex/commit/997204b7f9e54013dd4881fe3091481ca21f6e4c)
+
+**Feature flags**
+- added `code_mode_all_tools_schema` (UnderDevelopment, off by default)
+- changed `command_sessions_world_state` stage: "UnderDevelopment" → "Removed"
+
+**Commits that touched these files**
+- [#64939](https://github.com/openai/codex/pull/64939) Expose TypeScript signatures in Code Mode's `ALL_TOOLS` (#64939) (2026-12-01 06:54 UTC)
+- [#64993](https://github.com/openai/codex/pull/64993) Always track retained command sessions in world state (#64993) (2026-12-01 13:42 UTC)
+- [#65027](https://github.com/openai/codex/pull/65027) Make Guardian V3 housekeeper batch size configurable (#65027) (2026-12-01 16:38 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/092fc09d9a5c...997204b7f9e5)
+
 ## 2026-12-01 04:07 UTC · [`openai/codex@092fc09d9a5c`](https://github.com/openai/codex/commit/092fc09d9a5cfa67a512b4af673cc0ba7dc4402a)
 
 **Feature flags**
