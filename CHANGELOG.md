@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-01 04:07 UTC · [`openai/codex@092fc09d9a5c`](https://github.com/openai/codex/commit/092fc09d9a5cfa67a512b4af673cc0ba7dc4402a)
+
+**Feature flags**
+- changed `gateway_setup_wizard` default_enabled: False → True
+- changed `gcp_setup_wizard` default_enabled: False → True
+
+**Commits that touched these files**
+- [#64791](https://github.com/openai/codex/pull/64791) Enable the gateway setup wizard by default (#64791) (2026-11-30 19:07 UTC)
+- [#64795](https://github.com/openai/codex/pull/64795) Enable the Google Cloud Vertex AI setup wizard by default (#64795) (2026-11-30 19:22 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/bda8fc3c042a...092fc09d9a5c)
+
 ## 2026-11-30 13:18 UTC · [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454)
 
 **Feature flags**

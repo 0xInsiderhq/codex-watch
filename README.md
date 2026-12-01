@@ -7,15 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-11-30 13:18 UTC · [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454)
+### 2026-12-01 04:07 UTC · [`openai/codex@092fc09d9a5c`](https://github.com/openai/codex/commit/092fc09d9a5cfa67a512b4af673cc0ba7dc4402a)
 
 **Feature flags**
-- changed `guardian_native_action_framing` stage: "UnderDevelopment" → "Removed"
+- changed `gateway_setup_wizard` default_enabled: False → True
+- changed `gcp_setup_wizard` default_enabled: False → True
 
 **Commits that touched these files**
-- [#64729](https://github.com/openai/codex/pull/64729) Frame pending native multi-agent calls in Guardian reviews (#64729) (2026-11-30 12:52 UTC)
+- [#64791](https://github.com/openai/codex/pull/64791) Enable the gateway setup wizard by default (#64791) (2026-11-30 19:07 UTC)
+- [#64795](https://github.com/openai/codex/pull/64795) Enable the Google Cloud Vertex AI setup wizard by default (#64795) (2026-11-30 19:22 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/b9e830fb986a...bda8fc3c042a)
+[Full diff since the last change](https://github.com/openai/codex/compare/bda8fc3c042a...092fc09d9a5c)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +55,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@bda8fc3c042a`](https://github.com/openai/codex/commit/bda8fc3c042a6035e2349500e625633be0eeb454), committed 2026-11-30T13:09:06Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@092fc09d9a5c`](https://github.com/openai/codex/commit/092fc09d9a5cfa67a512b4af673cc0ba7dc4402a), committed 2026-12-01T03:06:11Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
