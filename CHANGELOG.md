@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-02 17:53 UTC · [`openai/codex@d67d903b6131`](https://github.com/openai/codex/commit/d67d903b613126ac331b3e2ed27e9fb0b8d12fcd)
+
+**Feature flags**
+- added `mcp_refresh_reason_telemetry` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#65120](https://github.com/openai/codex/pull/65120) Record why MCP runtimes refresh (#65120) (2026-12-02 00:41 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/997204b7f9e5...d67d903b6131)
+
 ## 2026-12-01 22:42 UTC · [`openai/codex@997204b7f9e5`](https://github.com/openai/codex/commit/997204b7f9e54013dd4881fe3091481ca21f6e4c)
 
 **Feature flags**

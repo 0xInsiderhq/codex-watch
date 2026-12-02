@@ -7,18 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-01 22:42 UTC · [`openai/codex@997204b7f9e5`](https://github.com/openai/codex/commit/997204b7f9e54013dd4881fe3091481ca21f6e4c)
+### 2026-12-02 17:53 UTC · [`openai/codex@d67d903b6131`](https://github.com/openai/codex/commit/d67d903b613126ac331b3e2ed27e9fb0b8d12fcd)
 
 **Feature flags**
-- added `code_mode_all_tools_schema` (UnderDevelopment, off by default)
-- changed `command_sessions_world_state` stage: "UnderDevelopment" → "Removed"
+- added `mcp_refresh_reason_telemetry` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#64939](https://github.com/openai/codex/pull/64939) Expose TypeScript signatures in Code Mode's `ALL_TOOLS` (#64939) (2026-12-01 06:54 UTC)
-- [#64993](https://github.com/openai/codex/pull/64993) Always track retained command sessions in world state (#64993) (2026-12-01 13:42 UTC)
-- [#65027](https://github.com/openai/codex/pull/65027) Make Guardian V3 housekeeper batch size configurable (#65027) (2026-12-01 16:38 UTC)
+- [#65120](https://github.com/openai/codex/pull/65120) Record why MCP runtimes refresh (#65120) (2026-12-02 00:41 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/092fc09d9a5c...997204b7f9e5)
+[Full diff since the last change](https://github.com/openai/codex/compare/997204b7f9e5...d67d903b6131)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -56,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@997204b7f9e5`](https://github.com/openai/codex/commit/997204b7f9e54013dd4881fe3091481ca21f6e4c), committed 2026-12-01T21:56:27Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@d67d903b6131`](https://github.com/openai/codex/commit/d67d903b613126ac331b3e2ed27e9fb0b8d12fcd), committed 2026-12-02T16:59:20Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
