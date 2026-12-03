@@ -2,6 +2,20 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-03 19:26 UTC · [`openai/codex@f671c95228bf`](https://github.com/openai/codex/commit/f671c95228bf910f6de0e95b0088a4d5d8f400de)
+
+**Feature flags**
+- added `pets` (Stable, on by default)
+- added `pets_creation` (Stable, on by default)
+
+**Model IDs anywhere in source**
+- removed `o3`
+
+**Commits that touched these files**
+- [#65371](https://github.com/openai/codex/pull/65371) Add feature flags for pets and custom pet creation (#65371) (2026-12-03 01:12 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/d67d903b6131...f671c95228bf)
+
 ## 2026-12-02 17:53 UTC · [`openai/codex@d67d903b6131`](https://github.com/openai/codex/commit/d67d903b613126ac331b3e2ed27e9fb0b8d12fcd)
 
 **Feature flags**

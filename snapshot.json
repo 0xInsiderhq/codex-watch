@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "d67d903b613126ac331b3e2ed27e9fb0b8d12fcd",
-  "commit_date": "2026-12-02T16:59:20Z"
+  "sha": "f671c95228bf910f6de0e95b0088a4d5d8f400de",
+  "commit_date": "2026-12-03T19:24:51Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -850,6 +850,14 @@
    "stage": "Stable",
    "default_enabled": true
   },
+  "pets": {
+   "stage": "Stable",
+   "default_enabled": true
+  },
+  "pets_creation": {
+   "stage": "Stable",
+   "default_enabled": true
+  },
   "in_app_local_automation": {
    "stage": "Stable",
    "default_enabled": true
@@ -1284,8 +1292,7 @@
   "gpt-live-1.1-codex": "codex-rs/core/src/realtime_conversation.rs",
   "gpt-oss": "codex-rs/model-provider-info/src/lib.rs",
   "gpt-realtime-1.5": "codex-rs/core/src/realtime_conversation.rs",
-  "gpt-reserve": "codex-rs/protocol/src/error.rs",
-  "o3": "codex-rs/utils/cli/src/config_override.rs"
+  "gpt-reserve": "codex-rs/protocol/src/error.rs"
  },
  "urls": [
   "https://ab.chatgpt.com/otlp/v1/metrics",
