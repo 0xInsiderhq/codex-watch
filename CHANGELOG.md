@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-04 09:58 UTC · [`openai/codex@f5089a5a6a9c`](https://github.com/openai/codex/commit/f5089a5a6a9c07719eaf648e8fb0f896ccdfc685)
+
+**Feature flags**
+- added `code_mode_schema_composition` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#65597](https://github.com/openai/codex/pull/65597) Preserve JSON Schema constraints in Code Mode signatures (#65597) (2026-12-03 23:53 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/f671c95228bf...f5089a5a6a9c)
+
 ## 2026-12-03 19:26 UTC · [`openai/codex@f671c95228bf`](https://github.com/openai/codex/commit/f671c95228bf910f6de0e95b0088a4d5d8f400de)
 
 **Feature flags**
