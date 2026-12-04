@@ -7,15 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-04 09:58 UTC · [`openai/codex@f5089a5a6a9c`](https://github.com/openai/codex/commit/f5089a5a6a9c07719eaf648e8fb0f896ccdfc685)
+### 2026-12-04 18:56 UTC · [`openai/codex@44d12036a1f3`](https://github.com/openai/codex/commit/44d12036a1f3982905710e776e14094b32ab309f)
 
 **Feature flags**
-- added `code_mode_schema_composition` (UnderDevelopment, off by default)
+- added `omit_tool_namespace_descriptions` (UnderDevelopment, off by default)
+- changed `command_sessions_world_state` default_enabled: False → True; stage: "Removed" → "Stable"
 
 **Commits that touched these files**
-- [#65597](https://github.com/openai/codex/pull/65597) Preserve JSON Schema constraints in Code Mode signatures (#65597) (2026-12-03 23:53 UTC)
+- [#65680](https://github.com/openai/codex/pull/65680) Add names-only hints for deferred tool namespaces (#65680) (2026-12-04 11:13 UTC)
+- [#65746](https://github.com/openai/codex/pull/65746) Make command session world-state updates configurable (#65746) (2026-12-04 18:34 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/f671c95228bf...f5089a5a6a9c)
+[Full diff since the last change](https://github.com/openai/codex/compare/f5089a5a6a9c...44d12036a1f3)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +55,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@f5089a5a6a9c`](https://github.com/openai/codex/commit/f5089a5a6a9c07719eaf648e8fb0f896ccdfc685), committed 2026-12-04T09:38:12Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@44d12036a1f3`](https://github.com/openai/codex/commit/44d12036a1f3982905710e776e14094b32ab309f), committed 2026-12-04T18:49:44Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

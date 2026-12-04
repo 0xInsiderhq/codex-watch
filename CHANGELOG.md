@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-04 18:56 UTC · [`openai/codex@44d12036a1f3`](https://github.com/openai/codex/commit/44d12036a1f3982905710e776e14094b32ab309f)
+
+**Feature flags**
+- added `omit_tool_namespace_descriptions` (UnderDevelopment, off by default)
+- changed `command_sessions_world_state` default_enabled: False → True; stage: "Removed" → "Stable"
+
+**Commits that touched these files**
+- [#65680](https://github.com/openai/codex/pull/65680) Add names-only hints for deferred tool namespaces (#65680) (2026-12-04 11:13 UTC)
+- [#65746](https://github.com/openai/codex/pull/65746) Make command session world-state updates configurable (#65746) (2026-12-04 18:34 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/f5089a5a6a9c...44d12036a1f3)
+
 ## 2026-12-04 09:58 UTC · [`openai/codex@f5089a5a6a9c`](https://github.com/openai/codex/commit/f5089a5a6a9c07719eaf648e8fb0f896ccdfc685)
 
 **Feature flags**
