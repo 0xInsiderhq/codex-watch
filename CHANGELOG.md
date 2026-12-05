@@ -2,6 +2,20 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-05 01:41 UTC · [`openai/codex@30a9e69edd5c`](https://github.com/openai/codex/commit/30a9e69edd5c433dce81f5b81f16f141e27d546f)
+
+**Feature flags**
+- added `compress_skill_paths` (UnderDevelopment, off by default)
+- added `defer_goal_tools` (Stable, on by default)
+- changed `omit_skill_descriptions` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+
+**Commits that touched these files**
+- [#65757](https://github.com/openai/codex/pull/65757) Load goal tools on demand by default (#65757) (2026-12-04 19:31 UTC)
+- [#65791](https://github.com/openai/codex/pull/65791) Compress reconstructible host skill paths in prompts (#65791) (2026-12-04 22:57 UTC)
+- [#65812](https://github.com/openai/codex/pull/65812) Omit skill descriptions from model-facing catalogs by default (#65812) (2026-12-05 01:22 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/44d12036a1f3...30a9e69edd5c)
+
 ## 2026-12-04 18:56 UTC · [`openai/codex@44d12036a1f3`](https://github.com/openai/codex/commit/44d12036a1f3982905710e776e14094b32ab309f)
 
 **Feature flags**

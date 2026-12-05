@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "44d12036a1f3982905710e776e14094b32ab309f",
-  "commit_date": "2026-12-04T18:49:44Z"
+  "sha": "30a9e69edd5c433dce81f5b81f16f141e27d546f",
+  "commit_date": "2026-12-05T01:22:31Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -963,6 +963,10 @@
    "default_enabled": true
   },
   "omit_skill_descriptions": {
+   "stage": "Stable",
+   "default_enabled": true
+  },
+  "compress_skill_paths": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
@@ -1079,6 +1083,10 @@
    "default_enabled": false
   },
   "goals": {
+   "stage": "Stable",
+   "default_enabled": true
+  },
+  "defer_goal_tools": {
    "stage": "Stable",
    "default_enabled": true
   },
@@ -1284,14 +1292,14 @@
   "gpt-5.4-nano": "codex-rs/core/src/compact_remote_v2_attempt.rs",
   "gpt-5.5": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
   "gpt-5.6-luna": "codex-rs/ext/guardian-v2/src/async_scorer/sampler.rs",
-  "gpt-5.6-sol": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
-  "gpt-5.6-terra": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
-  "gpt-6-astra": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
+  "gpt-5.6-sol": "codex-rs/ext/web-search/src/description.rs",
+  "gpt-5.6-terra": "codex-rs/ext/web-search/src/description.rs",
+  "gpt-6-astra": "codex-rs/ext/web-search/src/description.rs",
   "gpt-6-astra-wm": "codex-rs/tui/src/daybreak.rs",
   "gpt-6-luna": "codex-rs/ext/guardian-v2/src/async_scorer/decisions.rs",
-  "gpt-6-sol": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
+  "gpt-6-sol": "codex-rs/ext/web-search/src/description.rs",
   "gpt-6.1-sol": ".github/scripts/issue_labeler.py",
-  "gpt-6.1-terra": "codex-rs/model-provider/src/provider.rs",
+  "gpt-6.1-terra": "codex-rs/ext/web-search/src/description.rs",
   "gpt-6.2-astra": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
   "gpt-6.2-sol": "codex-rs/model-provider/src/amazon_bedrock/catalog.rs",
   "gpt-daybreak-blue-latest": "codex-rs/models-manager/models.json",
