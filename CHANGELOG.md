@@ -2,6 +2,17 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-05 18:43 UTC · [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc)
+
+**Feature flags**
+- added `config_tools` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#65895](https://github.com/openai/codex/pull/65895) Expose live turn settings in Code Mode and fix V2 slot accounting (#65895) (2026-12-05 14:38 UTC)
+- [#65897](https://github.com/openai/codex/pull/65897) Let users adjust subagent concurrency for the current session (#65897) (2026-12-05 14:52 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/30a9e69edd5c...a4f5ee362b77)
+
 ## 2026-12-05 01:41 UTC · [`openai/codex@30a9e69edd5c`](https://github.com/openai/codex/commit/30a9e69edd5c433dce81f5b81f16f141e27d546f)
 
 **Feature flags**

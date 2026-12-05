@@ -7,19 +7,16 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-05 01:41 UTC · [`openai/codex@30a9e69edd5c`](https://github.com/openai/codex/commit/30a9e69edd5c433dce81f5b81f16f141e27d546f)
+### 2026-12-05 18:43 UTC · [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc)
 
 **Feature flags**
-- added `compress_skill_paths` (UnderDevelopment, off by default)
-- added `defer_goal_tools` (Stable, on by default)
-- changed `omit_skill_descriptions` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- added `config_tools` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#65757](https://github.com/openai/codex/pull/65757) Load goal tools on demand by default (#65757) (2026-12-04 19:31 UTC)
-- [#65791](https://github.com/openai/codex/pull/65791) Compress reconstructible host skill paths in prompts (#65791) (2026-12-04 22:57 UTC)
-- [#65812](https://github.com/openai/codex/pull/65812) Omit skill descriptions from model-facing catalogs by default (#65812) (2026-12-05 01:22 UTC)
+- [#65895](https://github.com/openai/codex/pull/65895) Expose live turn settings in Code Mode and fix V2 slot accounting (#65895) (2026-12-05 14:38 UTC)
+- [#65897](https://github.com/openai/codex/pull/65897) Let users adjust subagent concurrency for the current session (#65897) (2026-12-05 14:52 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/44d12036a1f3...30a9e69edd5c)
+[Full diff since the last change](https://github.com/openai/codex/compare/30a9e69edd5c...a4f5ee362b77)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -57,7 +54,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@30a9e69edd5c`](https://github.com/openai/codex/commit/30a9e69edd5c433dce81f5b81f16f141e27d546f), committed 2026-12-05T01:22:31Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc), committed 2026-12-05T16:09:57Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
