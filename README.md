@@ -7,15 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-06 00:37 UTC · [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f)
+### 2026-12-06 23:34 UTC · [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9)
 
 **Feature flags**
-- added `defer_environment_context` (UnderDevelopment, off by default)
+- added `model_catalog_lookup` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#65950](https://github.com/openai/codex/pull/65950) Defer environment details to an on-demand lookup (#65950) (2026-12-05 23:11 UTC)
+- [#66068](https://github.com/openai/codex/pull/66068) Add on-demand lookup for subagent model choices (#66068) (2026-12-06 21:34 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/a4f5ee362b77...ae5fc446f809)
+[Full diff since the last change](https://github.com/openai/codex/compare/ae5fc446f809...ba6b1388d764)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f), committed 2026-12-05T23:35:29Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9), committed 2026-12-06T22:08:15Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

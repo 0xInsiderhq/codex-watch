@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-06 23:34 UTC · [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9)
+
+**Feature flags**
+- added `model_catalog_lookup` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#66068](https://github.com/openai/codex/pull/66068) Add on-demand lookup for subagent model choices (#66068) (2026-12-06 21:34 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/ae5fc446f809...ba6b1388d764)
+
 ## 2026-12-06 00:37 UTC · [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f)
 
 **Feature flags**

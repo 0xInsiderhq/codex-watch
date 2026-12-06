@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "ae5fc446f809fca463a3dad1eb4981f42117474f",
-  "commit_date": "2026-12-05T23:35:29Z"
+  "sha": "ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9",
+  "commit_date": "2026-12-06T22:08:15Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -663,6 +663,10 @@
    "default_enabled": false
   },
   "model_catalog_in_context": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "model_catalog_lookup": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
