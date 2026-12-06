@@ -7,16 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-05 18:43 UTC · [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc)
+### 2026-12-06 00:37 UTC · [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f)
 
 **Feature flags**
-- added `config_tools` (UnderDevelopment, off by default)
+- added `defer_environment_context` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#65895](https://github.com/openai/codex/pull/65895) Expose live turn settings in Code Mode and fix V2 slot accounting (#65895) (2026-12-05 14:38 UTC)
-- [#65897](https://github.com/openai/codex/pull/65897) Let users adjust subagent concurrency for the current session (#65897) (2026-12-05 14:52 UTC)
+- [#65950](https://github.com/openai/codex/pull/65950) Defer environment details to an on-demand lookup (#65950) (2026-12-05 23:11 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/30a9e69edd5c...a4f5ee362b77)
+[Full diff since the last change](https://github.com/openai/codex/compare/a4f5ee362b77...ae5fc446f809)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -54,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc), committed 2026-12-05T16:09:57Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f), committed 2026-12-05T23:35:29Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

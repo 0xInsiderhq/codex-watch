@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-06 00:37 UTC · [`openai/codex@ae5fc446f809`](https://github.com/openai/codex/commit/ae5fc446f809fca463a3dad1eb4981f42117474f)
+
+**Feature flags**
+- added `defer_environment_context` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#65950](https://github.com/openai/codex/pull/65950) Defer environment details to an on-demand lookup (#65950) (2026-12-05 23:11 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/a4f5ee362b77...ae5fc446f809)
+
 ## 2026-12-05 18:43 UTC · [`openai/codex@a4f5ee362b77`](https://github.com/openai/codex/commit/a4f5ee362b77f5d11d0ddd4a82d408f2d8fe08dc)
 
 **Feature flags**
