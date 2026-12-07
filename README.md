@@ -7,15 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-06 23:34 UTC · [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9)
+### 2026-12-07 04:40 UTC · [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766)
 
 **Feature flags**
-- added `model_catalog_lookup` (UnderDevelopment, off by default)
+- changed `tui_multi_backend` description: None → "Restart a local macOS or Linux TUI for /agents."; name: None → "Local and Cloud tasks"; stage: "UnderDevelopment" → "Experimental"
 
 **Commits that touched these files**
-- [#66068](https://github.com/openai/codex/pull/66068) Add on-demand lookup for subagent model choices (#66068) (2026-12-06 21:34 UTC)
+- [#66091](https://github.com/openai/codex/pull/66091) Expose local and Cloud tasks in the TUI experimental menu (#66091) (2026-12-07 01:33 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/ae5fc446f809...ba6b1388d764)
+[Full diff since the last change](https://github.com/openai/codex/compare/ba6b1388d764...837831438b6a)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9), committed 2026-12-06T22:08:15Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766), committed 2026-12-07T04:11:50Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

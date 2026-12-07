@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9",
-  "commit_date": "2026-12-06T22:08:15Z"
+  "sha": "837831438b6a20f8ac25bdc0d490d9b2d7fc6766",
+  "commit_date": "2026-12-07T04:11:50Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -279,8 +279,10 @@
    "default_enabled": true
   },
   "tui_multi_backend": {
-   "stage": "UnderDevelopment",
-   "default_enabled": false
+   "stage": "Experimental",
+   "default_enabled": false,
+   "name": "Local and Cloud tasks",
+   "description": "Restart a local macOS or Linux TUI for /agents."
   },
   "tui_extensions_statusline": {
    "stage": "Experimental",

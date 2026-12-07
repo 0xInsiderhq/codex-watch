@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-07 04:40 UTC · [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766)
+
+**Feature flags**
+- changed `tui_multi_backend` description: None → "Restart a local macOS or Linux TUI for /agents."; name: None → "Local and Cloud tasks"; stage: "UnderDevelopment" → "Experimental"
+
+**Commits that touched these files**
+- [#66091](https://github.com/openai/codex/pull/66091) Expose local and Cloud tasks in the TUI experimental menu (#66091) (2026-12-07 01:33 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/ba6b1388d764...837831438b6a)
+
 ## 2026-12-06 23:34 UTC · [`openai/codex@ba6b1388d764`](https://github.com/openai/codex/commit/ba6b1388d76499e7b6e45fd86ac5e6904bdc27a9)
 
 **Feature flags**
