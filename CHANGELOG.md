@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-07 16:24 UTC · [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a)
+
+**Feature flags**
+- added `defer_async_user_messaging` (Stable, on by default)
+- added `hide_model_catalog_in_context` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#66151](https://github.com/openai/codex/pull/66151) Defer async user messaging tools until discovered (#66151) (2026-12-07 08:50 UTC)
+- [#66170](https://github.com/openai/codex/pull/66170) Add a feature flag to hide the spawn model catalog from context (#66170) (2026-12-07 11:29 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/837831438b6a...0deacb508368)
+
 ## 2026-12-07 04:40 UTC · [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766)
 
 **Feature flags**

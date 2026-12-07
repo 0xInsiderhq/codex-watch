@@ -7,15 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-07 04:40 UTC · [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766)
+### 2026-12-07 16:24 UTC · [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a)
 
 **Feature flags**
-- changed `tui_multi_backend` description: None → "Restart a local macOS or Linux TUI for /agents."; name: None → "Local and Cloud tasks"; stage: "UnderDevelopment" → "Experimental"
+- added `defer_async_user_messaging` (Stable, on by default)
+- added `hide_model_catalog_in_context` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#66091](https://github.com/openai/codex/pull/66091) Expose local and Cloud tasks in the TUI experimental menu (#66091) (2026-12-07 01:33 UTC)
+- [#66151](https://github.com/openai/codex/pull/66151) Defer async user messaging tools until discovered (#66151) (2026-12-07 08:50 UTC)
+- [#66170](https://github.com/openai/codex/pull/66170) Add a feature flag to hide the spawn model catalog from context (#66170) (2026-12-07 11:29 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/ba6b1388d764...837831438b6a)
+[Full diff since the last change](https://github.com/openai/codex/compare/837831438b6a...0deacb508368)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +55,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@837831438b6a`](https://github.com/openai/codex/commit/837831438b6a20f8ac25bdc0d490d9b2d7fc6766), committed 2026-12-07T04:11:50Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a), committed 2026-12-07T15:43:12Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
