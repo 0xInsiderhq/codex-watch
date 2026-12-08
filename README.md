@@ -7,17 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-07 16:24 UTC · [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a)
+### 2026-12-08 05:20 UTC · [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4)
 
 **Feature flags**
-- added `defer_async_user_messaging` (Stable, on by default)
-- added `hide_model_catalog_in_context` (UnderDevelopment, off by default)
+- added `tui_dots` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#66151](https://github.com/openai/codex/pull/66151) Defer async user messaging tools until discovered (#66151) (2026-12-07 08:50 UTC)
-- [#66170](https://github.com/openai/codex/pull/66170) Add a feature flag to hide the spawn model catalog from context (#66170) (2026-12-07 11:29 UTC)
+- [#66228](https://github.com/openai/codex/pull/66228) Add Dot conversations to the Codex TUI (#66228) (2026-12-07 19:22 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/837831438b6a...0deacb508368)
+[Full diff since the last change](https://github.com/openai/codex/compare/0deacb508368...a288a05db820)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -55,7 +53,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a), committed 2026-12-07T15:43:12Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4), committed 2026-12-08T04:42:30Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

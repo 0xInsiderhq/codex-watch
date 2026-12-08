@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-08 05:20 UTC · [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4)
+
+**Feature flags**
+- added `tui_dots` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#66228](https://github.com/openai/codex/pull/66228) Add Dot conversations to the Codex TUI (#66228) (2026-12-07 19:22 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/0deacb508368...a288a05db820)
+
 ## 2026-12-07 16:24 UTC · [`openai/codex@0deacb508368`](https://github.com/openai/codex/commit/0deacb508368cda939eb57713c8fc55efec7ff6a)
 
 **Feature flags**
