@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-08 17:03 UTC · [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f)
+
+**Plan types**
+- added `FinServ`
+- added `HcConsumption`
+- added `Law`
+
+**Commits that touched these files**
+- [#66340](https://github.com/openai/codex/pull/66340) Support Enterprise consumption plans in Codex (#66340) (2026-12-08 07:38 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/a288a05db820...a35a6bc9e40c)
+
 ## 2026-12-08 05:20 UTC · [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4)
 
 **Feature flags**

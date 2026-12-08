@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "a288a05db820a4e4fa414141f69f8c1a3902d6b4",
-  "commit_date": "2026-12-08T04:42:30Z"
+  "sha": "a35a6bc9e40ca544b243e62d4475dd6815de9f6f",
+  "commit_date": "2026-12-08T16:56:38Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -1291,6 +1291,9 @@
   "SelfServeBusinessUsageBased",
   "Business",
   "Ent26",
+  "HcConsumption",
+  "Law",
+  "FinServ",
   "EnterpriseCbpAutomation",
   "EnterpriseCbpUsageBased",
   "Enterprise",

@@ -7,15 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-08 05:20 UTC · [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4)
+### 2026-12-08 17:03 UTC · [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f)
 
-**Feature flags**
-- added `tui_dots` (UnderDevelopment, off by default)
+**Plan types**
+- added `FinServ`
+- added `HcConsumption`
+- added `Law`
 
 **Commits that touched these files**
-- [#66228](https://github.com/openai/codex/pull/66228) Add Dot conversations to the Codex TUI (#66228) (2026-12-07 19:22 UTC)
+- [#66340](https://github.com/openai/codex/pull/66340) Support Enterprise consumption plans in Codex (#66340) (2026-12-08 07:38 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/0deacb508368...a288a05db820)
+[Full diff since the last change](https://github.com/openai/codex/compare/a288a05db820...a35a6bc9e40c)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +55,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@a288a05db820`](https://github.com/openai/codex/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4), committed 2026-12-08T04:42:30Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f), committed 2026-12-08T16:56:38Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
