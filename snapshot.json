@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "a35a6bc9e40ca544b243e62d4475dd6815de9f6f",
-  "commit_date": "2026-12-08T16:56:38Z"
+  "sha": "4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258",
+  "commit_date": "2026-12-09T02:37:34Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -665,16 +665,16 @@
    "default_enabled": false
   },
   "hide_model_catalog_in_context": {
-   "stage": "UnderDevelopment",
-   "default_enabled": false
+   "stage": "Stable",
+   "default_enabled": true
   },
   "model_catalog_in_context": {
-   "stage": "UnderDevelopment",
-   "default_enabled": false
+   "stage": "Stable",
+   "default_enabled": true
   },
   "model_catalog_lookup": {
-   "stage": "UnderDevelopment",
-   "default_enabled": false
+   "stage": "Stable",
+   "default_enabled": true
   },
   "multi_agent_v2_dynamic_tools": {
    "stage": "UnderDevelopment",
@@ -1031,6 +1031,10 @@
   "guardian_approval": {
    "stage": "Stable",
    "default_enabled": true
+  },
+  "guardian_audio_transcription": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
   },
   "guardian_include_additional_context": {
    "stage": "Stable",

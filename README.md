@@ -7,17 +7,19 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-08 17:03 UTC · [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f)
+### 2026-12-09 02:40 UTC · [`openai/codex@4c4f82e5fbd9`](https://github.com/openai/codex/commit/4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258)
 
-**Plan types**
-- added `FinServ`
-- added `HcConsumption`
-- added `Law`
+**Feature flags**
+- added `guardian_audio_transcription` (UnderDevelopment, off by default)
+- changed `hide_model_catalog_in_context` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `model_catalog_in_context` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `model_catalog_lookup` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
 
 **Commits that touched these files**
-- [#66340](https://github.com/openai/codex/pull/66340) Support Enterprise consumption plans in Codex (#66340) (2026-12-08 07:38 UTC)
+- [#66478](https://github.com/openai/codex/pull/66478) Enable on-demand subagent model lookup by default (#66478) (2026-12-08 19:58 UTC)
+- [#66512](https://github.com/openai/codex/pull/66512) Capture inline audio transcripts for Guardian approvals (#66512) (2026-12-08 23:52 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/a288a05db820...a35a6bc9e40c)
+[Full diff since the last change](https://github.com/openai/codex/compare/a35a6bc9e40c...4c4f82e5fbd9)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -55,7 +57,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f), committed 2026-12-08T16:56:38Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@4c4f82e5fbd9`](https://github.com/openai/codex/commit/4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258), committed 2026-12-09T02:37:34Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

@@ -2,6 +2,20 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-09 02:40 UTC · [`openai/codex@4c4f82e5fbd9`](https://github.com/openai/codex/commit/4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258)
+
+**Feature flags**
+- added `guardian_audio_transcription` (UnderDevelopment, off by default)
+- changed `hide_model_catalog_in_context` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `model_catalog_in_context` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `model_catalog_lookup` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+
+**Commits that touched these files**
+- [#66478](https://github.com/openai/codex/pull/66478) Enable on-demand subagent model lookup by default (#66478) (2026-12-08 19:58 UTC)
+- [#66512](https://github.com/openai/codex/pull/66512) Capture inline audio transcripts for Guardian approvals (#66512) (2026-12-08 23:52 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/a35a6bc9e40c...4c4f82e5fbd9)
+
 ## 2026-12-08 17:03 UTC · [`openai/codex@a35a6bc9e40c`](https://github.com/openai/codex/commit/a35a6bc9e40ca544b243e62d4475dd6815de9f6f)
 
 **Plan types**
