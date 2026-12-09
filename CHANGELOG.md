@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-09 15:34 UTC · [`openai/codex@d74f993b3b4b`](https://github.com/openai/codex/commit/d74f993b3b4b8f1b0d42063142dc038c83f0817d)
+
+**Feature flags**
+- added `defer_current_time_tool` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#66580](https://github.com/openai/codex/pull/66580) Defer current-time tool discovery in Code Mode (#66580) (2026-12-09 07:21 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/4c4f82e5fbd9...d74f993b3b4b)
+
 ## 2026-12-09 02:40 UTC · [`openai/codex@4c4f82e5fbd9`](https://github.com/openai/codex/commit/4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258)
 
 **Feature flags**

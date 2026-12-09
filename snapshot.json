@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "4c4f82e5fbd9fbbfa310010b9ac8c4871b58b258",
-  "commit_date": "2026-12-09T02:37:34Z"
+  "sha": "d74f993b3b4b8f1b0d42063142dc038c83f0817d",
+  "commit_date": "2026-12-09T15:33:14Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -1137,6 +1137,10 @@
    "default_enabled": false
   },
   "current_time_reminder": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "defer_current_time_tool": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
