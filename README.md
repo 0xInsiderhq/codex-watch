@@ -7,15 +7,18 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-09 15:34 UTC · [`openai/codex@d74f993b3b4b`](https://github.com/openai/codex/commit/d74f993b3b4b8f1b0d42063142dc038c83f0817d)
+### 2026-12-10 05:58 UTC · [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438)
 
 **Feature flags**
-- added `defer_current_time_tool` (UnderDevelopment, off by default)
+- added `reuse_executor_config_for_mcp` (UnderDevelopment, off by default)
+- changed `tui_extensions_statusline` default_enabled: False → True; description: "Restart the TUI, then use /statusline." → None; name: "Custom status line" → None; stage: "Experimental" → "Stable"
 
 **Commits that touched these files**
-- [#66580](https://github.com/openai/codex/pull/66580) Defer current-time tool discovery in Code Mode (#66580) (2026-12-09 07:21 UTC)
+- [#66693](https://github.com/openai/codex/pull/66693) Use a base WebSocket warm-up on cold resume (#66693) (2026-12-09 18:30 UTC)
+- [#66750](https://github.com/openai/codex/pull/66750) Reuse executor config reads for HTTP MCP discovery (#66750) (2026-12-10 01:37 UTC)
+- [#66774](https://github.com/openai/codex/pull/66774) Enable custom MCP status line providers by default (#66774) (2026-12-10 03:30 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/4c4f82e5fbd9...d74f993b3b4b)
+[Full diff since the last change](https://github.com/openai/codex/compare/d74f993b3b4b...0f2f1d2c848b)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -53,7 +56,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@d74f993b3b4b`](https://github.com/openai/codex/commit/d74f993b3b4b8f1b0d42063142dc038c83f0817d), committed 2026-12-09T15:33:14Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438), committed 2026-12-10T05:52:53Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

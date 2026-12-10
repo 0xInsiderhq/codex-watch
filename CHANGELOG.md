@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-10 05:58 UTC · [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438)
+
+**Feature flags**
+- added `reuse_executor_config_for_mcp` (UnderDevelopment, off by default)
+- changed `tui_extensions_statusline` default_enabled: False → True; description: "Restart the TUI, then use /statusline." → None; name: "Custom status line" → None; stage: "Experimental" → "Stable"
+
+**Commits that touched these files**
+- [#66693](https://github.com/openai/codex/pull/66693) Use a base WebSocket warm-up on cold resume (#66693) (2026-12-09 18:30 UTC)
+- [#66750](https://github.com/openai/codex/pull/66750) Reuse executor config reads for HTTP MCP discovery (#66750) (2026-12-10 01:37 UTC)
+- [#66774](https://github.com/openai/codex/pull/66774) Enable custom MCP status line providers by default (#66774) (2026-12-10 03:30 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/d74f993b3b4b...0f2f1d2c848b)
+
 ## 2026-12-09 15:34 UTC · [`openai/codex@d74f993b3b4b`](https://github.com/openai/codex/commit/d74f993b3b4b8f1b0d42063142dc038c83f0817d)
 
 **Feature flags**

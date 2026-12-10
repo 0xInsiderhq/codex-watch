@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "d74f993b3b4b8f1b0d42063142dc038c83f0817d",
-  "commit_date": "2026-12-09T15:33:14Z"
+  "sha": "0f2f1d2c848b00d98373915bbeed986f4df56438",
+  "commit_date": "2026-12-10T05:52:53Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -285,10 +285,8 @@
    "description": "Restart a local macOS or Linux TUI for /agents."
   },
   "tui_extensions_statusline": {
-   "stage": "Experimental",
-   "default_enabled": false,
-   "name": "Custom status line",
-   "description": "Restart the TUI, then use /statusline."
+   "stage": "Stable",
+   "default_enabled": true
   },
   "app_server_websocket_compression": {
    "stage": "UnderDevelopment",
@@ -501,6 +499,10 @@
    "default_enabled": false
   },
   "runtime_metrics": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "reuse_executor_config_for_mcp": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
