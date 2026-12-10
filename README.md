@@ -7,18 +7,21 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-10 05:58 UTC · [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438)
+### 2026-12-10 22:25 UTC · [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae)
 
 **Feature flags**
-- added `reuse_executor_config_for_mcp` (UnderDevelopment, off by default)
-- changed `tui_extensions_statusline` default_enabled: False → True; description: "Restart the TUI, then use /statusline." → None; name: "Custom status line" → None; stage: "Experimental" → "Stable"
+- added `host_skills_read` (UnderDevelopment, off by default)
+- added `pathless_host_skills` (UnderDevelopment, off by default)
+- added `prefer_search_mcp` (UnderDevelopment, off by default)
+- changed `tui_multi_backend` description: "Restart a local macOS or Linux TUI for /agents." → "Restart locally. /agents shows Cloud if available."
 
 **Commits that touched these files**
-- [#66693](https://github.com/openai/codex/pull/66693) Use a base WebSocket warm-up on cold resume (#66693) (2026-12-09 18:30 UTC)
-- [#66750](https://github.com/openai/codex/pull/66750) Reuse executor config reads for HTTP MCP discovery (#66750) (2026-12-10 01:37 UTC)
-- [#66774](https://github.com/openai/codex/pull/66774) Enable custom MCP status line providers by default (#66774) (2026-12-10 03:30 UTC)
+- [#66867](https://github.com/openai/codex/pull/66867) Enable the experimental Cloud backend in the Windows TUI (#66867) (2026-12-10 13:20 UTC)
+- [#66907](https://github.com/openai/codex/pull/66907) Add an opt-in Search MCP preference for local CLI threads (#66907) (2026-12-10 18:01 UTC)
+- [#66936](https://github.com/openai/codex/pull/66936) Let skills.read open host skills by name (#66936) (2026-12-10 20:33 UTC)
+- [#66966](https://github.com/openai/codex/pull/66966) List host skills by name when `skills.read` is available (#66966) (2026-12-10 22:14 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/d74f993b3b4b...0f2f1d2c848b)
+[Full diff since the last change](https://github.com/openai/codex/compare/0f2f1d2c848b...a3e2dc16a7cb)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -56,7 +59,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438), committed 2026-12-10T05:52:53Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae), committed 2026-12-10T22:23:57Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

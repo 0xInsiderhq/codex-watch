@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "0f2f1d2c848b00d98373915bbeed986f4df56438",
-  "commit_date": "2026-12-10T05:52:53Z"
+  "sha": "a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae",
+  "commit_date": "2026-12-10T22:23:57Z"
  },
  "models": {
   "gpt-6.2-sol": {
@@ -282,7 +282,7 @@
    "stage": "Experimental",
    "default_enabled": false,
    "name": "Local and Cloud tasks",
-   "description": "Restart a local macOS or Linux TUI for /agents."
+   "description": "Restart locally. /agents shows Cloud if available."
   },
   "tui_extensions_statusline": {
    "stage": "Stable",
@@ -484,6 +484,10 @@
   },
   "web_search_indexed_default": {
    "stage": "Stable",
+   "default_enabled": false
+  },
+  "prefer_search_mcp": {
+   "stage": "UnderDevelopment",
    "default_enabled": false
   },
   "standalone_web_search": {
@@ -987,6 +991,14 @@
    "default_enabled": true
   },
   "compress_skill_paths": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "host_skills_read": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "pathless_host_skills": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },

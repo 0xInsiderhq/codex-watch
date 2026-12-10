@@ -2,6 +2,22 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-10 22:25 UTC · [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae)
+
+**Feature flags**
+- added `host_skills_read` (UnderDevelopment, off by default)
+- added `pathless_host_skills` (UnderDevelopment, off by default)
+- added `prefer_search_mcp` (UnderDevelopment, off by default)
+- changed `tui_multi_backend` description: "Restart a local macOS or Linux TUI for /agents." → "Restart locally. /agents shows Cloud if available."
+
+**Commits that touched these files**
+- [#66867](https://github.com/openai/codex/pull/66867) Enable the experimental Cloud backend in the Windows TUI (#66867) (2026-12-10 13:20 UTC)
+- [#66907](https://github.com/openai/codex/pull/66907) Add an opt-in Search MCP preference for local CLI threads (#66907) (2026-12-10 18:01 UTC)
+- [#66936](https://github.com/openai/codex/pull/66936) Let skills.read open host skills by name (#66936) (2026-12-10 20:33 UTC)
+- [#66966](https://github.com/openai/codex/pull/66966) List host skills by name when `skills.read` is available (#66966) (2026-12-10 22:14 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/0f2f1d2c848b...a3e2dc16a7cb)
+
 ## 2026-12-10 05:58 UTC · [`openai/codex@0f2f1d2c848b`](https://github.com/openai/codex/commit/0f2f1d2c848b00d98373915bbeed986f4df56438)
 
 **Feature flags**
