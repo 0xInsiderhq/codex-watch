@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-11 11:44 UTC · [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546)
+
+**Feature flags**
+- added `chatgpt_account_switching` (UnderDevelopment, off by default)
+
+**Model IDs anywhere in source**
+- changed `gpt-reserve`: "codex-rs/protocol/src/error.rs" → "codex-rs/app-server-client/src/cloud_backend/model_defaults.rs"
+
+**Commits that touched these files**
+- [#67029](https://github.com/openai/codex/pull/67029) Add support for saving a second ChatGPT login (#67029) (2026-12-11 03:06 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/a3e2dc16a7cb...114057a7ca29)
+
 ## 2026-12-10 22:25 UTC · [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae)
 
 **Feature flags**

@@ -7,21 +7,18 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-10 22:25 UTC · [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae)
+### 2026-12-11 11:44 UTC · [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546)
 
 **Feature flags**
-- added `host_skills_read` (UnderDevelopment, off by default)
-- added `pathless_host_skills` (UnderDevelopment, off by default)
-- added `prefer_search_mcp` (UnderDevelopment, off by default)
-- changed `tui_multi_backend` description: "Restart a local macOS or Linux TUI for /agents." → "Restart locally. /agents shows Cloud if available."
+- added `chatgpt_account_switching` (UnderDevelopment, off by default)
+
+**Model IDs anywhere in source**
+- changed `gpt-reserve`: "codex-rs/protocol/src/error.rs" → "codex-rs/app-server-client/src/cloud_backend/model_defaults.rs"
 
 **Commits that touched these files**
-- [#66867](https://github.com/openai/codex/pull/66867) Enable the experimental Cloud backend in the Windows TUI (#66867) (2026-12-10 13:20 UTC)
-- [#66907](https://github.com/openai/codex/pull/66907) Add an opt-in Search MCP preference for local CLI threads (#66907) (2026-12-10 18:01 UTC)
-- [#66936](https://github.com/openai/codex/pull/66936) Let skills.read open host skills by name (#66936) (2026-12-10 20:33 UTC)
-- [#66966](https://github.com/openai/codex/pull/66966) List host skills by name when `skills.read` is available (#66966) (2026-12-10 22:14 UTC)
+- [#67029](https://github.com/openai/codex/pull/67029) Add support for saving a second ChatGPT login (#67029) (2026-12-11 03:06 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/0f2f1d2c848b...a3e2dc16a7cb)
+[Full diff since the last change](https://github.com/openai/codex/compare/a3e2dc16a7cb...114057a7ca29)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -59,7 +56,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@a3e2dc16a7cb`](https://github.com/openai/codex/commit/a3e2dc16a7cbb20f7db34d496044d6a4a93d38ae), committed 2026-12-10T22:23:57Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546), committed 2026-12-11T10:29:37Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
