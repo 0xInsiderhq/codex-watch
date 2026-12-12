@@ -7,18 +7,28 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-11 11:44 UTC · [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546)
+### 2026-12-12 04:34 UTC · [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33)
 
-**Feature flags**
-- added `chatgpt_account_switching` (UnderDevelopment, off by default)
-
-**Model IDs anywhere in source**
-- changed `gpt-reserve`: "codex-rs/protocol/src/error.rs" → "codex-rs/app-server-client/src/cloud_backend/model_defaults.rs"
+**Models in the bundled catalog**
+- added `gpt-6.3-astra` ("GPT-6.3-Astra", visibility list, context_window 272000)
+- changed `gpt-5.5` priority: 13 → 14
+- changed `gpt-5.6-luna` priority: 10 → 11
+- changed `gpt-5.6-sol` priority: 8 → 9
+- changed `gpt-5.6-terra` priority: 9 → 10
+- changed `gpt-6-astra` priority: 5 → 6
+- changed `gpt-6-luna` priority: 7 → 8
+- changed `gpt-6-sol` priority: 6 → 7
+- changed `gpt-6.1-sol` priority: 4 → 5
+- changed `gpt-6.1-terra` priority: 3 → 4
+- changed `gpt-6.2-astra` description: "Our most capable model for complex coding and professional work." → "Previous generation model for complex coding and professional work."; priority: 2 → 3
+- changed `gpt-6.2-sol` priority: 1 → 2
+- changed `gpt-daybreak-blue-latest` priority: 11 → 12
+- changed `gpt-daybreak-red-latest` priority: 12 → 13
 
 **Commits that touched these files**
-- [#67029](https://github.com/openai/codex/pull/67029) Add support for saving a second ChatGPT login (#67029) (2026-12-11 03:06 UTC)
+- [#67276](https://github.com/openai/codex/pull/67276) Add GPT-6.3 Astra to the Codex model catalogs (#67276) (2026-12-11 19:21 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/a3e2dc16a7cb...114057a7ca29)
+[Full diff since the last change](https://github.com/openai/codex/compare/114057a7ca29...2c8b08b2f005)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -41,6 +51,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 <!-- catalog:start -->
 | slug | name | visibility | context | reasoning |
 |---|---|---|---|---|
+| `gpt-6.3-astra` | GPT-6.3-Astra | list | 272000 (max 872000) | low, medium, high, xhigh, max, ultra, persistent |
 | `gpt-6.2-sol` | GPT-6.2-Sol | list | 500000 (max 872000) | low, medium, high, xhigh, max, ultra |
 | `gpt-6.2-astra` | GPT-6.2-Astra | list | 272000 (max 872000) | low, medium, high, xhigh, max, ultra |
 | `gpt-6.1-terra` | GPT-6.1 Terra | list | 500000 (max 872000) | low, medium, high, xhigh, max, ultra |
@@ -56,7 +67,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546), committed 2026-12-11T10:29:37Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33), committed 2026-12-12T03:49:20Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

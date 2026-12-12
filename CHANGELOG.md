@@ -2,6 +2,29 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-12 04:34 UTC · [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33)
+
+**Models in the bundled catalog**
+- added `gpt-6.3-astra` ("GPT-6.3-Astra", visibility list, context_window 272000)
+- changed `gpt-5.5` priority: 13 → 14
+- changed `gpt-5.6-luna` priority: 10 → 11
+- changed `gpt-5.6-sol` priority: 8 → 9
+- changed `gpt-5.6-terra` priority: 9 → 10
+- changed `gpt-6-astra` priority: 5 → 6
+- changed `gpt-6-luna` priority: 7 → 8
+- changed `gpt-6-sol` priority: 6 → 7
+- changed `gpt-6.1-sol` priority: 4 → 5
+- changed `gpt-6.1-terra` priority: 3 → 4
+- changed `gpt-6.2-astra` description: "Our most capable model for complex coding and professional work." → "Previous generation model for complex coding and professional work."; priority: 2 → 3
+- changed `gpt-6.2-sol` priority: 1 → 2
+- changed `gpt-daybreak-blue-latest` priority: 11 → 12
+- changed `gpt-daybreak-red-latest` priority: 12 → 13
+
+**Commits that touched these files**
+- [#67276](https://github.com/openai/codex/pull/67276) Add GPT-6.3 Astra to the Codex model catalogs (#67276) (2026-12-11 19:21 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/114057a7ca29...2c8b08b2f005)
+
 ## 2026-12-11 11:44 UTC · [`openai/codex@114057a7ca29`](https://github.com/openai/codex/commit/114057a7ca29f3681e617087c4952d063706b546)
 
 **Feature flags**
