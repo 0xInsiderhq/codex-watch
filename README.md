@@ -7,28 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-12 04:34 UTC · [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33)
+### 2026-12-15 11:38 UTC · [`openai/codex@74d685f14c11`](https://github.com/openai/codex/commit/74d685f14c11ba00b6e2b53e727348cf23be168d)
 
-**Models in the bundled catalog**
-- added `gpt-6.3-astra` ("GPT-6.3-Astra", visibility list, context_window 272000)
-- changed `gpt-5.5` priority: 13 → 14
-- changed `gpt-5.6-luna` priority: 10 → 11
-- changed `gpt-5.6-sol` priority: 8 → 9
-- changed `gpt-5.6-terra` priority: 9 → 10
-- changed `gpt-6-astra` priority: 5 → 6
-- changed `gpt-6-luna` priority: 7 → 8
-- changed `gpt-6-sol` priority: 6 → 7
-- changed `gpt-6.1-sol` priority: 4 → 5
-- changed `gpt-6.1-terra` priority: 3 → 4
-- changed `gpt-6.2-astra` description: "Our most capable model for complex coding and professional work." → "Previous generation model for complex coding and professional work."; priority: 2 → 3
-- changed `gpt-6.2-sol` priority: 1 → 2
-- changed `gpt-daybreak-blue-latest` priority: 11 → 12
-- changed `gpt-daybreak-red-latest` priority: 12 → 13
+**Feature flags**
+- changed `defer_environment_context` stage: "UnderDevelopment" → "Removed"
+- changed `tui_multi_backend` default_enabled: False → True; description: "Restart locally. /agents shows Cloud if available." → None; name: "Local and Cloud tasks" → None; stage: "Experimental" → "Stable"
 
 **Commits that touched these files**
-- [#67276](https://github.com/openai/codex/pull/67276) Add GPT-6.3 Astra to the Codex model catalogs (#67276) (2026-12-11 19:21 UTC)
+- [#67990](https://github.com/openai/codex/pull/67990) Enable TUI multi-backend support by default without delaying startup (#67990) (2026-12-14 18:35 UTC)
+- [#68048](https://github.com/openai/codex/pull/68048) Control environment context deferral per model (#68048) (2026-12-14 23:42 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/114057a7ca29...2c8b08b2f005)
+[Full diff since the last change](https://github.com/openai/codex/compare/2c8b08b2f005...74d685f14c11)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -67,7 +56,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33), committed 2026-12-12T03:49:20Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@74d685f14c11`](https://github.com/openai/codex/commit/74d685f14c11ba00b6e2b53e727348cf23be168d), committed 2026-12-15T10:48:51Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

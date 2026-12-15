@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "2c8b08b2f00536508cef8f4cc494e56ca9ac7f33",
-  "commit_date": "2026-12-12T03:49:20Z"
+  "sha": "74d685f14c11ba00b6e2b53e727348cf23be168d",
+  "commit_date": "2026-12-15T10:48:51Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -298,10 +298,8 @@
    "default_enabled": true
   },
   "tui_multi_backend": {
-   "stage": "Experimental",
-   "default_enabled": false,
-   "name": "Local and Cloud tasks",
-   "description": "Restart locally. /agents shows Cloud if available."
+   "stage": "Stable",
+   "default_enabled": true
   },
   "tui_extensions_statusline": {
    "stage": "Stable",
@@ -386,7 +384,7 @@
    "default_enabled": false
   },
   "defer_environment_context": {
-   "stage": "UnderDevelopment",
+   "stage": "Removed",
    "default_enabled": false
   },
   "compact_filesystem_context": {
@@ -1352,7 +1350,7 @@
  "model_ids": {
   "codex-auto-balanced": "codex-rs/tui/src/chatwidget/model_popups.rs",
   "codex-auto-fast": "codex-rs/tui/src/chatwidget/model_popups.rs",
-  "codex-auto-review": "codex-rs/core/src/guardian/reviewer_config.rs",
+  "codex-auto-review": "codex-rs/model-provider/src/provider.rs",
   "codex-auto-thorough": "codex-rs/tui/src/chatwidget/model_popups.rs",
   "gpt-4o-mini-transcribe": "codex-rs/codex-api/src/endpoint/realtime_websocket/methods_v2.rs",
   "gpt-5": "codex-rs/app-server-test-client/src/lib.rs",

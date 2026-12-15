@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-15 11:38 UTC · [`openai/codex@74d685f14c11`](https://github.com/openai/codex/commit/74d685f14c11ba00b6e2b53e727348cf23be168d)
+
+**Feature flags**
+- changed `defer_environment_context` stage: "UnderDevelopment" → "Removed"
+- changed `tui_multi_backend` default_enabled: False → True; description: "Restart locally. /agents shows Cloud if available." → None; name: "Local and Cloud tasks" → None; stage: "Experimental" → "Stable"
+
+**Commits that touched these files**
+- [#67990](https://github.com/openai/codex/pull/67990) Enable TUI multi-backend support by default without delaying startup (#67990) (2026-12-14 18:35 UTC)
+- [#68048](https://github.com/openai/codex/pull/68048) Control environment context deferral per model (#68048) (2026-12-14 23:42 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/2c8b08b2f005...74d685f14c11)
+
 ## 2026-12-12 04:34 UTC · [`openai/codex@2c8b08b2f005`](https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33)
 
 **Models in the bundled catalog**
