@@ -7,18 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-16 05:15 UTC · [`openai/codex@cfbce2dbd83f`](https://github.com/openai/codex/commit/cfbce2dbd83ffeed167bb5ae5f7d4bb9c5a446bd)
+### 2026-12-16 23:13 UTC · [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31)
 
 **Feature flags**
-- added `mcp_direct_call_mixed_output` (UnderDevelopment, off by default)
-- changed `external_agent_memory_import` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `incremental_exec_tools` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `statsig_gates` default_enabled: False → None; stage: "UnderDevelopment" → "Stable"
 
 **Commits that touched these files**
-- [#68286](https://github.com/openai/codex/pull/68286) Enable external agent memory import by default (#68286) (2026-12-15 17:48 UTC)
-- [#68392](https://github.com/openai/codex/pull/68392) Add opt-in support for mixed output from direct MCP tool calls (#68392) (2026-12-16 02:47 UTC)
-- [#68404](https://github.com/openai/codex/pull/68404) Separate host permissions from feature release stages (#68404) (2026-12-16 03:20 UTC)
+- [#68656](https://github.com/openai/codex/pull/68656) Enable Statsig gates by default in builds with a bundled client key (#68656) (2026-12-16 21:24 UTC)
+- [#68665](https://github.com/openai/codex/pull/68665) Enable `incremental_exec_tools` by default (#68665) (2026-12-16 22:06 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/74d685f14c11...cfbce2dbd83f)
+[Full diff since the last change](https://github.com/openai/codex/compare/cfbce2dbd83f...8e1f4d334a17)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -57,7 +56,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@cfbce2dbd83f`](https://github.com/openai/codex/commit/cfbce2dbd83ffeed167bb5ae5f7d4bb9c5a446bd), committed 2026-12-16T05:08:26Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31), committed 2026-12-16T23:08:28Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

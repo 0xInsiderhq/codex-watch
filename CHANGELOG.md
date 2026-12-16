@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-16 23:13 UTC · [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31)
+
+**Feature flags**
+- changed `incremental_exec_tools` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+- changed `statsig_gates` default_enabled: False → None; stage: "UnderDevelopment" → "Stable"
+
+**Commits that touched these files**
+- [#68656](https://github.com/openai/codex/pull/68656) Enable Statsig gates by default in builds with a bundled client key (#68656) (2026-12-16 21:24 UTC)
+- [#68665](https://github.com/openai/codex/pull/68665) Enable `incremental_exec_tools` by default (#68665) (2026-12-16 22:06 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/cfbce2dbd83f...8e1f4d334a17)
+
 ## 2026-12-16 05:15 UTC · [`openai/codex@cfbce2dbd83f`](https://github.com/openai/codex/commit/cfbce2dbd83ffeed167bb5ae5f7d4bb9c5a446bd)
 
 **Feature flags**
