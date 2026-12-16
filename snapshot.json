@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "74d685f14c11ba00b6e2b53e727348cf23be168d",
-  "commit_date": "2026-12-15T10:48:51Z"
+  "sha": "cfbce2dbd83ffeed167bb5ae5f7d4bb9c5a446bd",
+  "commit_date": "2026-12-16T05:08:26Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -548,8 +548,8 @@
    "default_enabled": false
   },
   "external_agent_memory_import": {
-   "stage": "UnderDevelopment",
-   "default_enabled": false
+   "stage": "Stable",
+   "default_enabled": true
   },
   "local_thread_store_compression": {
    "stage": "UnderDevelopment",
@@ -760,6 +760,10 @@
    "default_enabled": false
   },
   "mcp_tool_list_changed": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "mcp_direct_call_mixed_output": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },

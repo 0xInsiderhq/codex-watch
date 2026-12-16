@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-16 05:15 UTC · [`openai/codex@cfbce2dbd83f`](https://github.com/openai/codex/commit/cfbce2dbd83ffeed167bb5ae5f7d4bb9c5a446bd)
+
+**Feature flags**
+- added `mcp_direct_call_mixed_output` (UnderDevelopment, off by default)
+- changed `external_agent_memory_import` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
+
+**Commits that touched these files**
+- [#68286](https://github.com/openai/codex/pull/68286) Enable external agent memory import by default (#68286) (2026-12-15 17:48 UTC)
+- [#68392](https://github.com/openai/codex/pull/68392) Add opt-in support for mixed output from direct MCP tool calls (#68392) (2026-12-16 02:47 UTC)
+- [#68404](https://github.com/openai/codex/pull/68404) Separate host permissions from feature release stages (#68404) (2026-12-16 03:20 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/74d685f14c11...cfbce2dbd83f)
+
 ## 2026-12-15 11:38 UTC · [`openai/codex@74d685f14c11`](https://github.com/openai/codex/commit/74d685f14c11ba00b6e2b53e727348cf23be168d)
 
 **Feature flags**
