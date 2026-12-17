@@ -7,17 +7,18 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-16 23:13 UTC · [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31)
+### 2026-12-17 03:19 UTC · [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325)
 
 **Feature flags**
-- changed `incremental_exec_tools` default_enabled: False → True; stage: "UnderDevelopment" → "Stable"
-- changed `statsig_gates` default_enabled: False → None; stage: "UnderDevelopment" → "Stable"
+- added `rollout_image_blobs` (UnderDevelopment, off by default)
+- removed `incremental_tools_legacy_gcp`
 
 **Commits that touched these files**
-- [#68656](https://github.com/openai/codex/pull/68656) Enable Statsig gates by default in builds with a bundled client key (#68656) (2026-12-16 21:24 UTC)
-- [#68665](https://github.com/openai/codex/pull/68665) Enable `incremental_exec_tools` by default (#68665) (2026-12-16 22:06 UTC)
+- [#68695](https://github.com/openai/codex/pull/68695) Support persistent Guardian v3 shadow reviews (#68695) (2026-12-17 00:34 UTC)
+- [#68704](https://github.com/openai/codex/pull/68704) Add opt-in image blob storage for local rollouts (#68704) (2026-12-17 01:16 UTC)
+- [#68714](https://github.com/openai/codex/pull/68714) Use `incremental_tools` for regular GCP Responses (#68714) (2026-12-17 01:26 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/cfbce2dbd83f...8e1f4d334a17)
+[Full diff since the last change](https://github.com/openai/codex/compare/8e1f4d334a17...798d8a3b69f3)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -56,7 +57,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31), committed 2026-12-16T23:08:28Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325), committed 2026-12-17T03:02:39Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-17 03:19 UTC · [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325)
+
+**Feature flags**
+- added `rollout_image_blobs` (UnderDevelopment, off by default)
+- removed `incremental_tools_legacy_gcp`
+
+**Commits that touched these files**
+- [#68695](https://github.com/openai/codex/pull/68695) Support persistent Guardian v3 shadow reviews (#68695) (2026-12-17 00:34 UTC)
+- [#68704](https://github.com/openai/codex/pull/68704) Add opt-in image blob storage for local rollouts (#68704) (2026-12-17 01:16 UTC)
+- [#68714](https://github.com/openai/codex/pull/68714) Use `incremental_tools` for regular GCP Responses (#68714) (2026-12-17 01:26 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/8e1f4d334a17...798d8a3b69f3)
+
 ## 2026-12-16 23:13 UTC · [`openai/codex@8e1f4d334a17`](https://github.com/openai/codex/commit/8e1f4d334a17ca609e725066db4340bf8f5e1a31)
 
 **Feature flags**
