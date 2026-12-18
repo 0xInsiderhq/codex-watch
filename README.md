@@ -7,18 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-17 03:19 UTC · [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325)
+### 2026-12-18 00:39 UTC · [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8)
 
 **Feature flags**
-- added `rollout_image_blobs` (UnderDevelopment, off by default)
-- removed `incremental_tools_legacy_gcp`
+- changed `analytics_plan_history` default_enabled: False → True; description: "Preview five-hour and weekly allowance history for consumer accounts in /analytics." → None; name: "Analytics plan history" → None; stage: "Experimental" → "Removed"
 
 **Commits that touched these files**
-- [#68695](https://github.com/openai/codex/pull/68695) Support persistent Guardian v3 shadow reviews (#68695) (2026-12-17 00:34 UTC)
-- [#68704](https://github.com/openai/codex/pull/68704) Add opt-in image blob storage for local rollouts (#68704) (2026-12-17 01:16 UTC)
-- [#68714](https://github.com/openai/codex/pull/68714) Use `incremental_tools` for regular GCP Responses (#68714) (2026-12-17 01:26 UTC)
+- [#68950](https://github.com/openai/codex/pull/68950) Always show plan history for consumer accounts in `/analytics` (#68950) (2026-12-17 21:18 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/8e1f4d334a17...798d8a3b69f3)
+[Full diff since the last change](https://github.com/openai/codex/compare/798d8a3b69f3...dee711f17f09)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -57,7 +54,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325), committed 2026-12-17T03:02:39Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8), committed 2026-12-18T00:18:26Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

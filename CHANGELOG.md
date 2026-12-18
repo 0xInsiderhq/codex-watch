@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-18 00:39 UTC · [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8)
+
+**Feature flags**
+- changed `analytics_plan_history` default_enabled: False → True; description: "Preview five-hour and weekly allowance history for consumer accounts in /analytics." → None; name: "Analytics plan history" → None; stage: "Experimental" → "Removed"
+
+**Commits that touched these files**
+- [#68950](https://github.com/openai/codex/pull/68950) Always show plan history for consumer accounts in `/analytics` (#68950) (2026-12-17 21:18 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/798d8a3b69f3...dee711f17f09)
+
 ## 2026-12-17 03:19 UTC · [`openai/codex@798d8a3b69f3`](https://github.com/openai/codex/commit/798d8a3b69f322a65c8ec2481338b15d265ef325)
 
 **Feature flags**
