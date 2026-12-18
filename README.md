@@ -7,15 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-18 00:39 UTC · [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8)
+### 2026-12-18 21:48 UTC · [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969)
 
 **Feature flags**
-- changed `analytics_plan_history` default_enabled: False → True; description: "Preview five-hour and weekly allowance history for consumer accounts in /analytics." → None; name: "Analytics plan history" → None; stage: "Experimental" → "Removed"
+- added `direct_tool_namespace_updates` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#68950](https://github.com/openai/codex/pull/68950) Always show plan history for consumer accounts in `/analytics` (#68950) (2026-12-17 21:18 UTC)
+- [#69224](https://github.com/openai/codex/pull/69224) Allow unchanged direct tool namespaces to return by name (#69224) (2026-12-18 20:29 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/798d8a3b69f3...dee711f17f09)
+[Full diff since the last change](https://github.com/openai/codex/compare/dee711f17f09...f5a2ea15a858)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -54,7 +54,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8), committed 2026-12-18T00:18:26Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969), committed 2026-12-18T21:34:05Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-18 21:48 UTC · [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969)
+
+**Feature flags**
+- added `direct_tool_namespace_updates` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#69224](https://github.com/openai/codex/pull/69224) Allow unchanged direct tool namespaces to return by name (#69224) (2026-12-18 20:29 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/dee711f17f09...f5a2ea15a858)
+
 ## 2026-12-18 00:39 UTC · [`openai/codex@dee711f17f09`](https://github.com/openai/codex/commit/dee711f17f094608242ff2501d34829f2d9dfcb8)
 
 **Feature flags**
