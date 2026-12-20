@@ -7,15 +7,15 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-18 21:48 UTC · [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969)
+### 2026-12-20 08:25 UTC · [`openai/codex@0519eb6b0480`](https://github.com/openai/codex/commit/0519eb6b04800c9cecbb94c262f9bb3e9b0c9b51)
 
 **Feature flags**
-- added `direct_tool_namespace_updates` (UnderDevelopment, off by default)
+- added `additional_context_getter` (UnderDevelopment, off by default)
 
 **Commits that touched these files**
-- [#69224](https://github.com/openai/codex/pull/69224) Allow unchanged direct tool namespaces to return by name (#69224) (2026-12-18 20:29 UTC)
+- [#69530](https://github.com/openai/codex/pull/69530) Let models fetch deferred context by key during a turn (#69530) (2026-12-20 04:46 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/dee711f17f09...f5a2ea15a858)
+[Full diff since the last change](https://github.com/openai/codex/compare/f5a2ea15a858...0519eb6b0480)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -54,7 +54,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969), committed 2026-12-18T21:34:05Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@0519eb6b0480`](https://github.com/openai/codex/commit/0519eb6b04800c9cecbb94c262f9bb3e9b0c9b51), committed 2026-12-20T06:57:38Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed

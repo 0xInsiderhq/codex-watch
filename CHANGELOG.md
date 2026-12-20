@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-20 08:25 UTC · [`openai/codex@0519eb6b0480`](https://github.com/openai/codex/commit/0519eb6b04800c9cecbb94c262f9bb3e9b0c9b51)
+
+**Feature flags**
+- added `additional_context_getter` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#69530](https://github.com/openai/codex/pull/69530) Let models fetch deferred context by key during a turn (#69530) (2026-12-20 04:46 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/f5a2ea15a858...0519eb6b0480)
+
 ## 2026-12-18 21:48 UTC · [`openai/codex@f5a2ea15a858`](https://github.com/openai/codex/commit/f5a2ea15a858a37d3c31a9430cebd580b4164969)
 
 **Feature flags**
