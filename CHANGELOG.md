@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-22 06:57 UTC · [`openai/codex@cce7d4e9dfea`](https://github.com/openai/codex/commit/cce7d4e9dfea1ab6d6b0c0e4edfda98fd0ad3be8)
+
+**Feature flags**
+- added `file_image_token_accounting` (UnderDevelopment, off by default)
+- added `image_generation_minimal_rewrite` (UnderDevelopment, off by default)
+- added `image_generation_prompt_guidance` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#69975](https://github.com/openai/codex/pull/69975) Use prepared image dimensions to estimate tokens for compaction (#69975) (2026-12-22 01:57 UTC)
+- [#70006](https://github.com/openai/codex/pull/70006) Add opt-in prompt guidance for deferred ImageGen calls (#70006) (2026-12-22 06:05 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/d38f09a9b8be...cce7d4e9dfea)
+
 ## 2026-12-22 00:19 UTC · [`openai/codex@d38f09a9b8be`](https://github.com/openai/codex/commit/d38f09a9b8be3c8378c5e97677185d1e212d555e)
 
 **Feature flags**
