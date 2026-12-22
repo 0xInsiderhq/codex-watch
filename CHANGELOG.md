@@ -2,6 +2,19 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-22 00:19 UTC · [`openai/codex@d38f09a9b8be`](https://github.com/openai/codex/commit/d38f09a9b8be3c8378c5e97677185d1e212d555e)
+
+**Feature flags**
+- added `executor_plugin_reconciliation` (UnderDevelopment, off by default)
+
+**chatgpt.com / openai.com URLs**
+- added `https://chatgpt.com/backend-api/codex-voice/live`
+
+**Commits that touched these files**
+- [#69937](https://github.com/openai/codex/pull/69937) Add opt-in cloud plugin reconciliation to executor discovery (#69937) (2026-12-21 21:38 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/0519eb6b0480...d38f09a9b8be)
+
 ## 2026-12-20 08:25 UTC · [`openai/codex@0519eb6b0480`](https://github.com/openai/codex/commit/0519eb6b04800c9cecbb94c262f9bb3e9b0c9b51)
 
 **Feature flags**

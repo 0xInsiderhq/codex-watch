@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "0519eb6b04800c9cecbb94c262f9bb3e9b0c9b51",
-  "commit_date": "2026-12-20T06:57:38Z"
+  "sha": "d38f09a9b8be3c8378c5e97677185d1e212d555e",
+  "commit_date": "2026-12-21T23:35:02Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -885,6 +885,10 @@
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
+  "executor_plugin_reconciliation": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
   "skip_host_skill_discovery": {
    "stage": "UnderDevelopment",
    "default_enabled": false
@@ -1421,6 +1425,7 @@
   "https://chatgpt.com/backend-api",
   "https://chatgpt.com/backend-api/",
   "https://chatgpt.com/backend-api/codex",
+  "https://chatgpt.com/backend-api/codex-voice/live",
   "https://chatgpt.com/backend-api/plugins/export/curated",
   "https://chatgpt.com/backend-api/wham/app/appcast",
   "https://chatgpt.com/codex",
