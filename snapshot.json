@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "cce7d4e9dfea1ab6d6b0c0e4edfda98fd0ad3be8",
-  "commit_date": "2026-12-22T06:43:08Z"
+  "sha": "506b622602bfd57f336fee112ba7b19a253779b1",
+  "commit_date": "2026-12-22T20:43:43Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -773,6 +773,10 @@
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
+  "truncate_mcp_arguments": {
+   "stage": "Stable",
+   "default_enabled": true
+  },
   "mcp_connection_sharing": {
    "stage": "Stable",
    "default_enabled": true
@@ -794,6 +798,10 @@
    "default_enabled": false
   },
   "codex_apps_mcp_2026_07_28": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "apps_resource_links": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },

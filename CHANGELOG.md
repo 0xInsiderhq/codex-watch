@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-22 20:45 UTC · [`openai/codex@506b622602bf`](https://github.com/openai/codex/commit/506b622602bfd57f336fee112ba7b19a253779b1)
+
+**Feature flags**
+- added `apps_resource_links` (UnderDevelopment, off by default)
+- added `truncate_mcp_arguments` (Stable, on by default)
+
+**Commits that touched these files**
+- [#70158](https://github.com/openai/codex/pull/70158) Allow opting out of MCP argument truncation in paginated history (#70158) (2026-12-22 19:18 UTC)
+- [#70172](https://github.com/openai/codex/pull/70172) Read MCP resource links using the app account that returned them (#70172) (2026-12-22 20:25 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/cce7d4e9dfea...506b622602bf)
+
 ## 2026-12-22 06:57 UTC · [`openai/codex@cce7d4e9dfea`](https://github.com/openai/codex/commit/cce7d4e9dfea1ab6d6b0c0e4edfda98fd0ad3be8)
 
 **Feature flags**

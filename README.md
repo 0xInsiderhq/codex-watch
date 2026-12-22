@@ -7,18 +7,17 @@ OpenAI ships Codex in the open. Model catalogs, plan names and feature flags lan
 ## Latest change
 
 <!-- latest:start -->
-### 2026-12-22 06:57 UTC · [`openai/codex@cce7d4e9dfea`](https://github.com/openai/codex/commit/cce7d4e9dfea1ab6d6b0c0e4edfda98fd0ad3be8)
+### 2026-12-22 20:45 UTC · [`openai/codex@506b622602bf`](https://github.com/openai/codex/commit/506b622602bfd57f336fee112ba7b19a253779b1)
 
 **Feature flags**
-- added `file_image_token_accounting` (UnderDevelopment, off by default)
-- added `image_generation_minimal_rewrite` (UnderDevelopment, off by default)
-- added `image_generation_prompt_guidance` (UnderDevelopment, off by default)
+- added `apps_resource_links` (UnderDevelopment, off by default)
+- added `truncate_mcp_arguments` (Stable, on by default)
 
 **Commits that touched these files**
-- [#69975](https://github.com/openai/codex/pull/69975) Use prepared image dimensions to estimate tokens for compaction (#69975) (2026-12-22 01:57 UTC)
-- [#70006](https://github.com/openai/codex/pull/70006) Add opt-in prompt guidance for deferred ImageGen calls (#70006) (2026-12-22 06:05 UTC)
+- [#70158](https://github.com/openai/codex/pull/70158) Allow opting out of MCP argument truncation in paginated history (#70158) (2026-12-22 19:18 UTC)
+- [#70172](https://github.com/openai/codex/pull/70172) Read MCP resource links using the app account that returned them (#70172) (2026-12-22 20:25 UTC)
 
-[Full diff since the last change](https://github.com/openai/codex/compare/d38f09a9b8be...cce7d4e9dfea)
+[Full diff since the last change](https://github.com/openai/codex/compare/cce7d4e9dfea...506b622602bf)
 <!-- latest:end -->
 
 Full history in [CHANGELOG.md](CHANGELOG.md). Machine-readable in [changes.jsonl](changes.jsonl).
@@ -57,7 +56,7 @@ Test files and `#[cfg(test)]` blocks are skipped, so `gpt-test` and friends don'
 | `gpt-5.5` | GPT-5.5 | list | 272000 | low, medium, high, xhigh |
 | `codex-auto-review` | Codex Auto Review | hide | 272000 (max 872000) | low, medium, high, xhigh, max |
 
-From [`openai/codex@cce7d4e9dfea`](https://github.com/openai/codex/commit/cce7d4e9dfea1ab6d6b0c0e4edfda98fd0ad3be8), committed 2026-12-22T06:43:08Z. Hidden models are in the catalog but not in the picker.
+From [`openai/codex@506b622602bf`](https://github.com/openai/codex/commit/506b622602bfd57f336fee112ba7b19a253779b1), committed 2026-12-22T20:43:43Z. Hidden models are in the catalog but not in the picker.
 <!-- catalog:end -->
 
 ## Found before this repo existed
