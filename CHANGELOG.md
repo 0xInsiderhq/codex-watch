@@ -2,6 +2,18 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-23 06:59 UTC · [`openai/codex@254fb6369c0e`](https://github.com/openai/codex/commit/254fb6369c0ee81c68cdcf0c996116e7156410a4)
+
+**Feature flags**
+- added `backend_first_thread_delete` (UnderDevelopment, off by default)
+- added `proactive_audio_history_trimming` (Stable, on by default)
+
+**Commits that touched these files**
+- [#70200](https://github.com/openai/codex/pull/70200) Make proactive audio history trimming configurable (#70200) (2026-12-23 01:44 UTC)
+- [#70230](https://github.com/openai/codex/pull/70230) Gate local thread deletion on optional backend acknowledgment (#70230) (2026-12-23 04:07 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/506b622602bf...254fb6369c0e)
+
 ## 2026-12-22 20:45 UTC · [`openai/codex@506b622602bf`](https://github.com/openai/codex/commit/506b622602bfd57f336fee112ba7b19a253779b1)
 
 **Feature flags**

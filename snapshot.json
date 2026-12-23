@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "506b622602bfd57f336fee112ba7b19a253779b1",
-  "commit_date": "2026-12-22T20:43:43Z"
+  "sha": "254fb6369c0ee81c68cdcf0c996116e7156410a4",
+  "commit_date": "2026-12-23T04:07:13Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -280,6 +280,10 @@
    "default_enabled": true
   },
   "cli_resume_account_check": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "backend_first_thread_delete": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
@@ -1004,6 +1008,10 @@
   "file_backed_tool_audio": {
    "stage": "UnderDevelopment",
    "default_enabled": false
+  },
+  "proactive_audio_history_trimming": {
+   "stage": "Stable",
+   "default_enabled": true
   },
   "image_resize_notice": {
    "stage": "UnderDevelopment",
