@@ -2,6 +2,16 @@
 
 Newest first. Every entry is a change in the public `openai/codex` source.
 
+## 2026-12-24 07:15 UTC · [`openai/codex@c38deaad7415`](https://github.com/openai/codex/commit/c38deaad741577294d6fc4769532ec6c3d07dc79)
+
+**Feature flags**
+- added `truthful_environment_status` (UnderDevelopment, off by default)
+
+**Commits that touched these files**
+- [#70444](https://github.com/openai/codex/pull/70444) Report environment readiness on demand behind a feature flag (#70444) (2026-12-24 02:18 UTC)
+
+[Full diff since the last change](https://github.com/openai/codex/compare/254fb6369c0e...c38deaad7415)
+
 ## 2026-12-23 06:59 UTC · [`openai/codex@254fb6369c0e`](https://github.com/openai/codex/commit/254fb6369c0ee81c68cdcf0c996116e7156410a4)
 
 **Feature flags**

@@ -2,8 +2,8 @@
  "schema": 1,
  "source": {
   "repo": "openai/codex",
-  "sha": "254fb6369c0ee81c68cdcf0c996116e7156410a4",
-  "commit_date": "2026-12-23T04:07:13Z"
+  "sha": "c38deaad741577294d6fc4769532ec6c3d07dc79",
+  "commit_date": "2026-12-24T02:18:43Z"
  },
  "models": {
   "gpt-6.3-astra": {
@@ -378,6 +378,10 @@
    "default_enabled": false
   },
   "deferred_executor": {
+   "stage": "UnderDevelopment",
+   "default_enabled": false
+  },
+  "truthful_environment_status": {
    "stage": "UnderDevelopment",
    "default_enabled": false
   },
